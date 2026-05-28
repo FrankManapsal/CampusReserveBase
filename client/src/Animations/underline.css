@@ -1,0 +1,35 @@
+/* Apply this class to your Link components */
+.animated-underline {
+    display: inline-block; /* Or block, depending on layout */
+    position: relative;
+    color: #ffffff; /* Assuming white text based on your navbar */
+    text-decoration: none; /* Remove default underline */
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+  }
+  
+  /* Initial state of the pseudo-element (hidden) */
+  .animated-underline::after {
+    content: '';
+    position: absolute;
+    width: 0; /* Starts with zero width */
+    height: 2px; /* Thickness of the underline */
+    display: block;
+    margin-top: 2px; /* Space between text and underline */
+    right: 0; /* Starts animation from the right */
+    background: #d1d5db; /* Underline color (light gray) */
+    transition: width 0.2s ease; /* Animate the width */
+    -webkit-transition: width 0.2s ease;
+  }
+  
+  /* State on hover */
+  .animated-underline:hover::after {
+    width: 100%; /* Expands to full width */
+    left: 0; /* Anchors animation start to the left */
+    background: #d1d5db; /* Ensure color stays */
+  }
+  
+  /* Optional: Change text color on hover */
+  .animated-underline:hover {
+    color: #d1d5db; /* Light gray on hover */
+  }
+  

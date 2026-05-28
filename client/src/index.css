@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --white: #FEFEFE;
+  --maroon: #5C2731;
+  --gray: rgb(230, 230, 230);
+  --btn-pad: 0.4rem 1rem;
+}
+
+ul, ol {
+  list-style-type: none;
+}
+
+body {
+  background-color: var(--maroon);
+}
+
+h1 {
+  color: var(--white);
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 0;
+}
+
+button {
+  outline: var(--maroon) 2px solid;
+  color: var(--maroon);
+  border: 0;
+  border-radius: 0.2rem;
+  background-color: transparent;
+}
+
+.btn-2 {
+  outline: var(--white) 2px solid;
+  color: var(--white);
+}
